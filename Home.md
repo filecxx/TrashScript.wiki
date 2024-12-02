@@ -1,1 +1,3 @@
-Welcome to the TrashScript wiki!
+
+- [TrashScript](trashscript.md)
+- [TrashScript Lib](trashscript_lib.md)

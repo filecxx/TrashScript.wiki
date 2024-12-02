@@ -1,1 +1,5 @@
- 
+- [TrashScript](trashscript.md)
+    - [bind](trashscript/bind.md)
+    - [config](trashscript/config.md) 
+    - [variables](trashscript/variables.md) 
+    - [exec](trashscript/exec.md) 
