@@ -243,3 +243,29 @@ TrashScript.perperties.HTTP_Intermedia = function(option,resolve_callback)
     resolve_callback({status:200,status_text:"text",headers:{},body:"response content"})
 }
 ```
+
+### Members:
+```js
+{
+    method: String,
+    url: String,
+    request_headers: Object,
+    options: function(options_object),
+    request: function(post_data),
+}
+```
+
+### Result:
+```js
+{
+    status: Number,         //status code
+    status_text: String,    //status text
+    body: String,           //response body
+    text: String,           //response text
+    XML: String,            //formatted response xml
+    JSON: String,           //formatted response JSON, or null
+
+    header: function(name)  //response headers, if name is undefined, it returns all headers
+}
+
+```
