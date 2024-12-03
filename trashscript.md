@@ -81,6 +81,13 @@ context.exec();
 After creating an instance with `TrashScript(source_code, callback)`, use the exec member function to execute the code.
 
 ```js
+exec(context)
+```
+<span style="color: red;font-weight: bold">
+The content parameter of the exec method serves as the default this object for the function. If this parameter is not provided, the this object will default to an empty object {}. It is not recommended to use window as this parameter, as it allows access to all window functions but may lead to modifications of properties within the window object. This means that the code executed in TrashScript would no longer be isolated.
+</span>
+
+```js
 var context = TrashScript("return 123",function(e)
 {
     /*
