@@ -27,8 +27,6 @@ The timestamp() function returns a datetime value based on a date or datetime va
 #### [URL](https://developer.mozilla.org/docs/Web/API/URL/URL)
 #### [console](https://developer.mozilla.org/docs/Web/API/console)
 #### [JSON](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-#### [localStorage](https://developer.mozilla.org/docs/Web/API/Window/localStorage)
-#### [sessionStorage](https://developer.mozilla.org/docs/Web/API/Window/sessionStorage)
 
 ---
 ## DOM

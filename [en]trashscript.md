@@ -77,15 +77,28 @@ context.variables({global_var1:123}); //add global variables
 context.exec();
 ```
 
+## terminate
+```js
+context.terminate();
+```
+The terminate method is designed to stop code execution. 
+
+However, this process does not happen instantly.
+
+If there are any ongoing asynchronous operations, such as HTTP requests or a sleep function, the termination will only occur once those operations are complete. When the termination is finished, the callback function will return a status of 'error', with the error type specified as 'terminated'.
+
+
 ## exec
 After creating an instance with `TrashScript(source_code, callback)`, use the exec member function to execute the code.
 
 ```js
-exec(context)
+context.exec(object = context)
 ```
 
 **_The content parameter of the exec method serves as the default this object for the function. 
+
 If this parameter is not provided, the this object will default to an empty object {}. 
+
 It is not recommended to use `window` as this parameter, as it allows access to all `window` functions but may lead to modifications of properties within the `window` object. This means that the code executed in TrashScript would no longer be isolated._**
 
 
