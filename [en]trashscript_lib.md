@@ -79,6 +79,7 @@ result   = elements.each(function(i,element){
 ```html
 <span id="content" style="color:red"></span>
 ```
+
 ```js
 //Get the corresponding computed style from an element.
 color = $("#content").css("color")
@@ -93,6 +94,38 @@ color = $("#content").css("color")
 src = $("img").attr("src");
 ```
 
+#### prop
+get property from a DOM object
+```js
+$("div").prop("dom_property")
+```
+
+```js
+$("div").prop(function(name,value){
+    if(name === "key"){
+        return value;
+    }
+})
+```
+
+#### data
+get data from a DOM dataset object
+```js
+$("div").data("dataset_property")
+```
+```js
+$("div").data(function(name,value){
+    if(name === "key"){
+        return value;
+    }
+})
+```
+
+#### click
+Click all elements
+```js
+$("button").click();
+```
 
 #### text
 ```html
